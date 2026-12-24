@@ -20,7 +20,7 @@ LiDAR로 작업자를 따라가고, 놓치면 충전소로 스스로 돌아가�
 
 - [세 줄 톡](https://github.com/weedain03/sejultalk): 이미지 속 한국어 글을 세 문장으로 요약하고 음성으로 저장하는 프로그램 (C++, OpenCV, Tesseract)
 - [얼굴 스티커 필터](https://github.com/weedain03/face_sticker_final): 웹캠 얼굴에 스티커를 실시간으로 합성 (C++, OpenCV)
-
+- [악천후 객체 인식 향상 실험](https://github.com/weedain03/weather-adaptive-yolo): 악천후 상황에서 날씨별 보정을 적용시켜 객체 인식 향상을 실험하는 연구
 ## 활동
 
 - **자율주행 스케일카 대회 참가** (2024.03 – 2024.12, 미래자동차 동아리): 실내 트랙에서 차선, 라바콘, 횡단보도 미션을 수행하는 ROS 기반 자율주행
